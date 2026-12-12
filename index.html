@@ -1,74 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a0f14">
-  <title>Home · Argus Tech</title>
-  <meta name="description" content="Argus Tech provides remote PC care for businesses. Argus Business Care looks after your company's PCs from afar, at R323 per PC per month, with 20 remote fixes per PC.">
-  <meta name="robots" content="index,follow">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Argus Tech · Your PC, looked after</title>
+<meta name="description" content="Argus is a PC support agent. Report a problem in plain words and Argus fixes Windows and software problems on your PCs, remotely. R325 per PC per month.">
+<meta name="theme-color" content="#050a12">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://argustechza.github.io/">
+<link rel="icon" type="image/png" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Argus Tech">
+<meta property="og:title" content="Argus Tech · Your PC, looked after">
+<meta property="og:description" content="Argus is a PC support agent. Report a problem in plain words and Argus fixes Windows and software problems on your PCs, remotely. R325 per PC per month.">
+<meta property="og:image" content="https://argustechza.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="img/poster.jpg">
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="index.html">
-        <img class="logo" src="logo.svg" width="38" height="38" alt="">
-        <span><strong>Argus Tech</strong><span class="tag">Remote PC care for business</span></span>
-      </a>
-      <nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="services.html">Services & pricing</a></li><li><a href="terms.html">Terms</a></li><li><a href="refunds.html">Refunds</a></li><li><a href="delivery.html">Delivery</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-    </div>
-  </header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="img/logo-256.png" width="42" height="42" alt=""><span><b>ARGUS</b><small>PC SUPPORT AGENT</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a class="link" href="#video">Watch</a><a class="link" href="#how">How it works</a><a class="link" href="#included">What's included</a><a class="link" href="#privacy">Privacy</a><a class="link" href="#pricing">Pricing</a><a class="link" href="#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="mailto:argustch@gmail.com?subject=Argus%20for%20my%20PCs&body=Hi%2C%20I%27d%20like%20Argus%20on%20my%20PCs.%0AHow%20many%20PCs%3A%20">Email us</a>
+    </nav>
+  </div>
+</header>
 
-  <section class="hero" id="home">
-    <div class="wrap">
-      <h1>Remote PC care that keeps work moving.</h1>
-      <p class="lead">Argus Tech looks after your company’s computers from afar. A dedicated support assistant watches for faults, reports them, and helps get them fixed, so your team spends less time stuck on everyday Windows problems.</p>
-      <p class="note hardware">Argus fixes software and Windows problems remotely. If a problem is caused by hardware, Argus will tell you — Argus cannot fix hardware limitations or physical faults remotely.</p>
-      <p><a class="cta" href="services.html">See services and pricing</a> &nbsp; <a class="cta secondary" href="contact.html">Contact us</a></p>
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="weave" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="eyebrow">PC support agent</span>
+    <h1>Your PC, <span class="grad">looked after.</span></h1>
+    <p class="lead">Argus fixes Windows and software problems on your computers, remotely. Report a problem in plain words, follow every step live, and get back to work.</p>
+    <div class="video-wrap" id="video">
+      <div class="video-frame"><div class="video-inner">
+        <video id="argus-video" preload="none" playsinline poster="img/poster.jpg" aria-label="Argus in action, a four minute video">
+          <source src="video/argus-720.mp4" type="video/mp4">
+          Your browser can't play this video. <a href="video/argus-720.mp4">Open the video file</a>.
+        </video>
+        <button class="play" id="play-btn" type="button" aria-label="Watch Argus in action, 4 minute video"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span><span class="cap">Watch Argus in action &middot; 4 min</span></button>
+      </div></div>
+      <p class="vnote">Video not playing? <a href="video/argus-720.mp4">Open it directly</a>.</p>
     </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <h2>What Argus Tech does</h2>
-      <div class="grid cards">
-        <article class="card"><h3>Remote PC care</h3><p>We help with everyday Windows problems on company computers that have the Argus app installed and are switched on and connected to the internet.</p></article>
-        <article class="card"><h3>Fault reports</h3><p>When something goes wrong, the app records the fault so it can be reviewed and handled in a clear, repeatable way.</p></article>
-        <article class="card"><h3>A dedicated support assistant</h3><p>A dedicated support assistant looks after all your company’s PCs, and is there when something needs attention.</p></article>
-        <article class="card"><h3>Staff home PCs too</h3><p>Staff home PCs can be added to the same plan, at the same price, so work machines away from the office are looked after as well.</p></article>
-      </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:argustch@gmail.com?subject=Argus%20for%20my%20PCs&body=Hi%2C%20I%27d%20like%20Argus%20on%20my%20PCs.%0AHow%20many%20PCs%3A%20">Get Argus on my PC</a>
+      <a class="btn btn-ghost" href="#pricing">See pricing</a>
     </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <h2>Argus Business Care</h2>
-      <div class="grid cards feature-plan">
-        <article class="plan feature">
-          <h3>Argus Business Care</h3>
-          <p class="price">R323 <small>per PC / month</small></p>
-          <p>A dedicated support assistant looks after all your company’s PCs. Includes 20 remote fixes per PC each month. Staff home PCs can be added at the same price. Unlimited fixes for the whole company are quoted separately — contact us for a price.</p>
-        </article>
-      </div>
-      <p class="muted">All prices are in ZAR. Unused fixes reset on the 1st of each month and do not carry over. If a PC uses all 20 fixes in a month, further fixes wait until we approve them. See the <a href="services.html">services and pricing</a> page for the full details.</p>
-    </div>
-  </section>
+    <ul class="chips" aria-label="Highlights">
+      <li>Easy install</li><li>Asks before it changes anything</li><li>Restore point and undo</li><li>Usually replies within about a minute</li><li>Works worldwide</li>
+    </ul>
+  </div>
+</section>
 
-  <footer>
-    <div class="wrap foot">
-      <div>
-        <strong>Argus Tech</strong>
-        <p>Remote PC care and support for businesses. Payments are processed by PayFast. Argus Tech never stores card details.</p>
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">How it works</span><h2>Three steps. That's it.</h2><p>No call-outs, no waiting around for IT.</p></div>
+    <ol class="steps">
+      <li class="step reveal"><div class="n">1</div><h3>We send you a link</h3><p>One click and Argus is on your PC. It sits quietly in the tray until you need it.</p></li>
+      <li class="step reveal"><div class="n">2</div><h3>Report a problem in your own words</h3><p>Type what's wrong, paste a picture or take a screenshot. It goes straight to your support bot.</p></li>
+      <li class="step reveal"><div class="n">3</div><h3>Argus checks, asks, then fixes</h3><p>Look-only checks run silently. Before it changes anything it asks first and saves a restore point. You get a plain answer at the end.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec alt" id="see">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">See it in action</span><h2>Clear, calm and in plain words</h2><p>Real screens from the Argus app.</p></div>
+    <div class="rows">
+      <div class="row reveal"><div class="shot"><img src="img/shot-home.jpg" width="1222" height="847" loading="lazy" alt="The Argus home screen showing the PC's processor, memory, disk and network, with a Report a problem button and the support bot's name"></div>
+        <div><span class="eyebrow">Your support bot</span><h3>A bot with its own name</h3><p>Every company gets its own named support bot that looks after all of its PCs.</p><p>See how your PC is doing live: processor, memory, disk, network and Wi-Fi.</p></div></div>
+      <div class="row flip reveal"><div class="shot"><img src="img/shot-report.jpg" width="726" height="750" loading="lazy" alt="The Report a problem window with a message typed in plain words and a Screenshot button"></div>
+        <div><span class="eyebrow">Ask for help</span><h3>Report a problem in your own words</h3><p>In plain words. Paste a picture or take a screenshot, and your support bot starts checking.</p><p>Follow every step live and keep using your PC.</p></div></div>
+      <div class="row reveal"><div class="shot"><img src="img/shot-fix.jpg" width="1222" height="847" loading="lazy" alt="Argus fixing a printer problem, saving a restore point first"></div>
+        <div><span class="eyebrow">Asks first</span><h3>Nothing changes without your OK</h3><p>A restore point is saved first. If a fix doesn't work out, it is undone safely.</p><p>Look-only checks run silently, so nothing pops up and your staff keep working.</p></div></div>
+      <div class="row flip reveal"><div class="shot"><img src="img/shot-wifi.jpg" width="1222" height="847" loading="lazy" alt="A message in Argus saying the internet is back after Wi-Fi was turned off and on"></div>
+        <div><span class="eyebrow">Internet down?</span><h3>Wi-Fi problems fix themselves</h3><p>Argus notices, waits about 5 minutes, then turns Wi-Fi off and on once. Your network settings are not changed.</p></div></div>
+    </div>
+    <p class="fine">Screens from the Argus demo, with an example company.</p>
+  </div>
+</section>
+
+<section class="sec" id="fixes">
+  <div class="wrap">
+    <div class="fix-box reveal">
+      <span class="eyebrow">What it can fix</span>
+      <h3 style="margin-top:14px">Anything on your PC, except hardware</h3>
+      <p>The software side of your PC. Not broken parts.</p>
+      <ul class="tags"><li>Windows problems</li><li>Programs</li><li>Wi-Fi &amp; internet</li><li>Email &amp; Outlook</li><li>Printers</li><li>A slow PC</li><li>Updates</li></ul>
+      <p class="note">If a problem turns out to be hardware, Argus tells you.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="included">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">What's included</span><h2>Everything in one simple app</h2></div>
+    <ul class="grid">
+      <li class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1"/></svg></span><h3>Easy install</h3><p>One click from a link we send you, and Argus is on your PC.</p></li>
+      <li class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><h3>Report in plain words</h3><p>Type it, paste a picture or take a screenshot. No jargon.</p></li>
+      <li class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><h3>Follow every step live</h3><p>See what Argus is checking and doing, and keep using your PC.</p></li>
+      <li class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Quiet look-only checks</h3><p>The right checks for the problem you describe, with nothing popping up on screen.</p></li>
+      <li class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.3 7.8 8 9 4.7-1.2 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Asks before it changes anything</h3><p>Nothing changes without your OK, and you get a plain answer at the end.</p></li>
+      <li class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></span><h3>Restore point and undo</h3><p>A restore point first. If a fix doesn't work out, it is undone safely.</p></li>
+      <li class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0"/><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/></svg></span><h3>Wi-Fi fixes itself</h3><p>When the internet drops, Argus turns Wi-Fi off and on once to get you back online.</p></li>
+      <li class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M6 18h6M9 14v4"/><rect x="18" y="8" width="4" height="8" rx="1"/></svg></span><h3>One bot for all your PCs</h3><p>Several PCs, one named support bot that looks after them all.</p></li>
+      <li class="card reveal"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Fast replies</h3><p>Usually replies within about a minute. Past fixes are there to look back on any time.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="privacy">
+  <div class="wrap privacy">
+    <div class="reveal"><span class="eyebrow">Privacy</span><h2>Your personal files stay yours.</h2><p>Argus only looks at what the problem needs. It asks before any change, and it does not go browsing through your personal files.</p><p><a href="privacy.html">Read the privacy policy</a></p></div>
+    <ul class="ticks reveal"><li>Only what the problem needs</li><li>No browsing through your personal files</li><li>Asks before any change</li><li>A restore point first, and an undo</li></ul>
+  </div>
+</section>
+
+<section class="sec alt" id="pricing">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Pricing</span><h2>One simple price</h2><p>No plans to compare. Just one price per PC.</p></div>
+    <div class="price-grid">
+      <div class="price reveal">
+        <span class="eyebrow">Argus</span>
+        <div class="amt"><small>R</small>325</div>
+        <p class="per">per PC per month</p>
+        <ul><li>Everything shown in the video</li><li>Easy install from a link we send you</li><li>Usually replies within about a minute</li><li>Cancel any time</li></ul>
+        <a class="btn btn-primary" href="mailto:argustch@gmail.com?subject=Argus%20for%20my%20PCs&body=Hi%2C%20I%27d%20like%20Argus%20on%20my%20PCs.%0AHow%20many%20PCs%3A%20">Get Argus on my PC</a>
+        <p class="tiny">Prices in South African rand.</p>
       </div>
-      <div class="policies">
-        <a href="services.html">Services &amp; pricing</a>
-        <a href="terms.html">Terms</a>
-        <a href="refunds.html">Refunds</a>
-        <a href="delivery.html">Delivery</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="contact.html">Contact</a>
+      <div class="biz reveal">
+        <span class="eyebrow">Business</span>
+        <h3>More PCs, a server or a network?</h3>
+        <p>Business packages are available on quotation. Tell us what you have and we'll come back with a price.</p>
+        <div><a class="btn btn-ghost" href="mailto:argustch@gmail.com?subject=Argus%20business%20quotation&body=Hi%2C%20I%27d%20like%20a%20quotation.%0AHow%20many%20PCs%3A%20%0ADo%20we%20have%20a%20server%20or%20a%20network%3A%20">Ask for a quotation</a></div>
       </div>
     </div>
-  </footer>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Questions</span><h2>Quick answers</h2></div>
+    <div class="faq">
+      <details class="reveal"><summary>What can Argus fix?</summary><div><p>Anything on your PC except hardware: Windows problems, programs, Wi-Fi and internet, email and Outlook, printers (the software side), a slow PC and updates.</p></div></details>
+      <details class="reveal"><summary>What can't it fix?</summary><div><p>Hardware, meaning broken parts. If a problem turns out to be hardware, Argus tells you.</p></div></details>
+      <details class="reveal"><summary>How do I install it?</summary><div><p>We send you a private link. One click and Argus is on your PC. There is no public download.</p></div></details>
+      <details class="reveal"><summary>Will it change things without asking?</summary><div><p>No. Look-only checks run silently, but Argus asks before it changes anything. It saves a restore point first, and a fix that doesn't work out is undone safely.</p></div></details>
+      <details class="reveal"><summary>What about my personal files?</summary><div><p>They stay yours. Argus only looks at what the problem needs and doesn't browse through your personal files.</p></div></details>
+      <details class="reveal"><summary>How quickly will I get a reply?</summary><div><p>Usually within about a minute. Questions and replies stay in one chat.</p></div></details>
+      <details class="reveal"><summary>I have several PCs. Can Argus look after them all?</summary><div><p>Yes. Every company gets its own named support bot that looks after all of its PCs. For more PCs, a server or a network, ask for a business quotation.</p></div></details>
+      <details class="reveal"><summary>Where does it work?</summary><div><p>Anywhere, worldwide, as long as the PC is switched on and connected to the internet.</p></div></details>
+      <details class="reveal"><summary>How do I cancel?</summary><div><p>Email us at any time. See the <a href="refunds.html">refund and cancellation policy</a>.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap reveal">
+    <img src="img/logo-256.png" width="96" height="96" alt="">
+    <h2>Get Argus on your PCs today</h2>
+    <p>Send us an email and we'll reply with your private install link.</p>
+    <a class="btn btn-primary" href="mailto:argustch@gmail.com?subject=Argus%20for%20my%20PCs&body=Hi%2C%20I%27d%20like%20Argus%20on%20my%20PCs.%0AHow%20many%20PCs%3A%20">Email us</a>
+    <a class="mail" href="mailto:argustch@gmail.com">argustch@gmail.com</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <strong style="color:#fff;letter-spacing:.14em">ARGUS TECH</strong>
+      <p>Remote PC care and support. Payments are processed by PayFast. Argus Tech never stores card details.</p>
+      <p><a href="mailto:argustch@gmail.com">argustch@gmail.com</a></p>
+    </div>
+    <nav aria-label="Policies">
+      <a href="services.html">Pricing</a>
+      <a href="terms.html">Terms</a>
+      <a href="refunds.html">Refunds</a>
+      <a href="delivery.html">Delivery</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+<script src="site.js" defer></script>
 </body>
 </html>
